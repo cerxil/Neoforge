@@ -1,2 +1,103 @@
-# Neoforge
-zelez network minecraft NeoForge mod pack
+# zelez NeoForge minecraft pack
+This is just a private server with some friends I choice to upload it here to make it easier to update and install
+
+**I do not own or lisenced these mods this project is under MIT. Check the mods for their respected liseneces.**
+
+## Season 1 mods
+
+- [Accessories](https://modrinth.com/mod/jtmvUHXj) [1\.1\.0\-beta\.53\+1\.21\.1] by Blodhgarm, chyzman, Dr\.Zeal
+- [Another Furniture](https://modrinth.com/mod/ulloLmqG) [4\.0\.2] by Starfish Studios, Crispytwig, Synthestra
+- [AppleSkin](https://modrinth.com/mod/EsAfCjCV) [3\.0\.8\+mc1\.21] by squeek
+- [Architectury](https://modrinth.com/mod/lhGA9TYQ) [13\.0\.8] by shedaniel
+- [Armor Poser](https://modrinth.com/mod/PFwYNrHb) [6\.2\.3] by Mrbysco, ShyNieke
+- [Ars Nouveau](https://modrinth.com/mod/TKB6INcv) [5\.11\.2] by Bailey Hollingsworth
+- [BaguetteLib](https://modrinth.com/mod/OfKzpbRU) [1\.1\.6] by Leclowndu93150
+- [Better lib](https://modrinth.com/mod/2x0ULgTj) [1\.0\.109] by Reggarf
+- [Brewin' And Chewin'](https://modrinth.com/mod/hIu9KJTT) [4\.4\.2] by Probleyes, Umpaz, MerchantCalico
+- [Cluttered](https://modrinth.com/mod/UnAEo77V) [3\.0\.3\-1\.21\.1] by YellowChuJelly, Blake
+- [Comforts](https://modrinth.com/mod/SaCpeal4) [9\.0\.5\+1\.21\.1] by Illusive Soulworks
+- [Corpse](https://modrinth.com/mod/WrpuIfhw) [1\.21\.1\-1\.1\.13] by Max Henkel
+- [Corpse Curios Compatibility](https://modrinth.com/mod/pJGcKPh1) [3\.1\.3] by Leclowndu93150
+- [CosmeticArmorReworkedForked](https://modrinth.com/mod/6cpT8CUC) [1\.21\.1\-0\.0\.4]
+- [Crate Delight](https://modrinth.com/mod/9rlXSyLg) [25\.09\.22\-1\.21\-neoforge] by Axperty
+- [Create](https://modrinth.com/mod/LNytGWDc) [6\.0\.9] by simibubi
+- [Create Big Cannons](https://modrinth.com/mod/GWp4jCJj) [5\.11\.2] by rbasamoyai
+- [Create Cafe](https://modrinth.com/mod/O3hKBfwC) [1\.4\.3] by Myst \(1mphuls3\)
+- [Create Confectionery](https://modrinth.com/mod/WPE5gRs9) [1\.1\.0] by Furti\_Two
+- [Create Crafts & Additions](https://modrinth.com/mod/kU1G12Nn) [1\.5\.10] by MRH0
+- [Create JEI Compat](https://modrinth.com/mod/1fkSpqmV) [1\.0\.2]
+- [Create Railways Navigator](https://modrinth.com/mod/Dq3STxps) [1\.21\.1\-beta\-0\.8\.5] by MrJulsen
+- [Create Slice & Dice](https://modrinth.com/mod/GmjmRQ0A) [4\.2\.2] by possible\_triangle
+- [Create Stuff & Additions](https://modrinth.com/mod/aq9qUUQG) [2\.0\.9] by Furti\_Two
+- [Create Stuff and Addition Tank Fix](https://modrinth.com/mod/LANuxfjR) [1\.3] by swzo
+- [Create: Additional Logistics](https://modrinth.com/mod/CZaz7aje) [1\.4\.5] by Khloe Leclair
+- [Create: Bells & Whistles](https://modrinth.com/mod/gJ5afkVv) [0\.4\.7\-1\.21\.1] by lev
+- [Create: Better Motors](https://modrinth.com/mod/PzouXFuY) [3\.1\.9] by Reggarf
+- [Create: Central Kitchen](https://modrinth.com/mod/btq68HMO) [2\.3\.0] by DragonsPlus
+- [Create: Copycats\+](https://modrinth.com/mod/UT2M39wf) [3\.0\.4\+mc\.1\.21\.1\-neoforge] by Lysine, Bennyboy1695, Redcat\_XVIII
+- [Create: Dragons Plus](https://modrinth.com/mod/dzb1a5WV) [1\.8\.7] by DragonsPlus
+- [Create: Dreams n' Desires](https://modrinth.com/mod/JmybsfWs) [2\.2d\-BETA] by LopyLuna
+- [Create: Enchantment Industry](https://modrinth.com/mod/JWGBpFUP) [2\.3\.0] by DragonsPlus
+- [Create: Framed](https://modrinth.com/mod/15fFZ3f4) [1\.7\.3] by DakotaPride
+- [Create: Interiors](https://modrinth.com/mod/r4Knci2k) [0\.6\.1] by sudolev, rdh
+- [Create: Numismatics](https://www.curseforge.com/projects/1473449) [1\.0\.19integration\+neoforge\-mc1\.21\.1\-local] by IThundxr, Violet, Pink, Slimeist, Razziel
+- [Create: Numismatics](https://modrinth.com/mod/Jdbbtt0i) [1\.0\.19\+neoforge\-mc1\.21\.1] by IThundxr, Violet, Pink, Slimeist, Razziel
+- [Create: Oxidized](https://modrinth.com/mod/X9kjRZeX) [0\.1\.3] by Pyzpre
+- [Create: Power Loader](https://modrinth.com/mod/wPQ6GgFE) [2\.0\.3\-mc1\.21\.1] by Lysine
+- [Create: Steam 'n' Rails 1\.21\.1](https://modrinth.com/mod/L3Jv0QZI) [0\.1\.0\+neoforge\-mc1\.21\.1] by PoppyBlossom, Chameleon538
+- [Create: Trading Floor](https://modrinth.com/mod/WROfLLvn) [3\.0\.16] by Cake, Tazer
+- [Critters and Companions](https://modrinth.com/mod/Yd4wb5wZ) [1\.21\.1\-2\.3\.4] by Joosh, EterDelta
+- [Curios API](https://modrinth.com/mod/vvuO3ImH) [9\.5\.1\+1\.21\.1] by C4
+- [Easy Anvils](https://modrinth.com/mod/OZBR5JT5) [21\.1\.0] by Fuzs
+- [Easy Magic](https://modrinth.com/mod/9hx3AbJM) [21\.1\.4] by Fuzs
+- [EdivadLib](https://modrinth.com/mod/a8Jk9kpK) [3\.0\.0] by Edivad99
+- [End Remastered](https://modrinth.com/mod/ZJTGwAND) [6\.0\.2] by Jack Bagel
+- [End Remastered Additions](https://modrinth.com/mod/z3QkIKOR) [1\.1\.0] by Yori3o
+- [Envelope](https://modrinth.com/mod/bINSbhYK) [0\.5\.2] by mortuusars, ceit\.wonders
+- [Explorer's Compass](https://modrinth.com/mod/RV1qfVQ8) [1\.21\.1\-3\.0\.3\-neoforge] by ChaosTheDude
+- [Exposure](https://modrinth.com/mod/hB899VmG) [1\.9\.14] by mortuusars
+- [Exposure Polaroid](https://modrinth.com/mod/WEWiqYkW) [1\.1\.2] by mortuusars
+- [ExtraStorage](https://modrinth.com/mod/T34cBZKl) [5\.0\.8] by Edivad99
+- [Farmer's Delight](https://modrinth.com/mod/R2OftAxM) [1\.2\.10] by vectorwing
+- [Farmer's Pizzeria](https://modrinth.com/mod/L4BVXQ8I) [1\.0\.1] by Hardzi
+- [Ferrite Core](https://modrinth.com/mod/uXXizFIs) [7\.0\.3] by malte0811
+- [Friends&Foes](https://modrinth.com/mod/BOCJKD49) [4\.0\.21] by Faboslav
+- [Friends&Foes \- Flowery Mooblooms](https://modrinth.com/mod/wYtDgIUZ) [3\.0\.2] by Faboslav
+- [GeckoLib 4](https://modrinth.com/mod/8BmcQJ2H) [4\.8\.4] by Gecko, Eliot, AzureDoom, DerToaster, Tslat, Witixin
+- [Horseman](https://modrinth.com/mod/qIv5FhAA) [1\.5\.9] by mortuusars
+- [Immersive Furniture](https://modrinth.com/mod/SvN6UGeF) [0\.1\.3\+1\.21\.1] by Luke100000
+- [Jade](https://modrinth.com/mod/nvQzSEkH) [15\.10\.5\+neoforge] by Snownee
+- [Just Enough Items](https://modrinth.com/mod/u6dRKJwZ) [19\.27\.0\.340] by mezz
+- [Kotlin for Forge](https://modrinth.com/mod/ordsPcFz) [NrSebcsG]
+- [More Delight](https://modrinth.com/mod/znHQQtuU) [25\.07\.28a\-1\.21\-neoforge] by Axperty
+- [Nature's Compass](https://modrinth.com/mod/fPetb5Kh) [1\.21\.1\-3\.0\.2\-neoforge] by ChaosTheDude
+- [No Chat Reports](https://modrinth.com/mod/qQyHxfxd) [1\.21\.1\-v2\.9\.1] by Aizistral
+- [Polymorph](https://modrinth.com/mod/tagwiZkJ) [1\.1\.0\+1\.21\.1] by Illusive Soulworks
+- [Puzzles Lib](https://modrinth.com/mod/QAGBst4M) [21\.1\.39] by Fuzs
+- [Recipe Modification Lib](https://modrinth.com/mod/fRIu3HNp) [0\.1\.2]
+- [Refined Storage](https://modrinth.com/mod/KDvYkUg3) [2\.0\.1] by Refined Mods
+- [Refined Storage \- Curios Integration](https://modrinth.com/mod/s6zjL86N) [1\.0\.0] by Refined Mods
+- [Refined Storage \- JEI Integration](https://modrinth.com/mod/VzR5wiLo) [1\.0\.0] by Refined Mods
+- [Refined Storage \- Quartz Arsenal](https://modrinth.com/mod/gnwGOmBf) [1\.0\.6] by Refined Mods
+- [Resourceful Lib](https://modrinth.com/mod/G1hIVOrD) [3\.0\.12] by ThatGravyBoat, Epic\_Oreo
+- [Ribbits](https://modrinth.com/mod/8YcE8y4T) [1\.21\.1\-NeoForge\-4\.1\.6] by Joosh, YUNGNICKYOUNG, HellionGames, Refresh Studios
+- [Ritchie's Projectile Library](https://modrinth.com/mod/B3pb093D) [2\.1\.2] by rbasamoyai
+- [Simple Voice Chat](https://modrinth.com/mod/9eGKb6K1) [1\.21\.1\-2\.6\.12] by Max Henkel
+- [Sophisticated Backpacks](https://modrinth.com/mod/TyCTlI4b) [3\.25\.30] by P3pp3rF1y, Ridanisaurus
+- [Sophisticated Backpacks Create Integration](https://modrinth.com/mod/s85zLEDe) [0\.1\.5] by P3pp3rF1y
+- [Sophisticated Core](https://modrinth.com/mod/nmoqTijg) [1\.4\.6] by P3pp3rF1y
+- [Sophisticated Storage](https://modrinth.com/mod/hMlaZH8f) [1\.5\.28] by P3pp3rF1y, Ridanisaurus
+- [Sophisticated Storage Create Integration](https://modrinth.com/mod/MJ0hdevs) [0\.1\.13] by P3pp3rF1y
+- [Stoneworks](https://modrinth.com/mod/FzyTKtVF) [21\.1\.0] by Fuzs
+- [Storage Delight](https://modrinth.com/mod/LTTvOp5L) [25\.12\.09\-1\.21\-neoforge] by Axperty
+- [Trade Cycling](https://modrinth.com/mod/qpPoAL6m) [1\.21\.1\-1\.0\.18] by Max Henkel
+- [Universal Grid](https://modrinth.com/mod/kpMfA312) [1\.21\.1\-0\.2\.4] by Ultramega
+- [Vegan Delight](https://modrinth.com/mod/Na8nA0jA) [2\.0\.0\-beta4]
+- [Wilder Flowers](https://modrinth.com/mod/8lUQapTY) [1\.1\.0\+1\.21\.1] by cassiancc, Kobber, ProbablyEkho, DavigJ
+- [Xaero Train Map](https://www.curseforge.com/projects/1295594) [1\.0\.0] by 1Foxy2
+- [Xaero's Minimap](https://www.curseforge.com/projects/263420) [25\.3\.10] by xaero96
+- [Xaero's World Map](https://www.curseforge.com/projects/317780) [1\.40\.11] by xaero96
+- [YUNG's API](https://modrinth.com/mod/Ua7DFN59) [1\.21\.1\-NeoForge\-5\.1\.6] by YUNGNICKYOUNG
+- [YetAnotherConfigLib](https://modrinth.com/mod/1eAoo2KR) [3\.8\.2\+1\.21\.1\-neoforge] by isXander
+- [create: things and misc](https://modrinth.com/mod/uWrs8XlB) [1\.0\.0] by To0pa, Unusual Squad, MCreator
+- [oωo](https://modrinth.com/mod/ccKDOlHs) [0\.12\.15\.5\-beta\.1\+1\.21] by glisco, Blodhgarm, BasiqueEvangelist, Noaaan
