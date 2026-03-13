@@ -7,11 +7,6 @@ This is just a private server with some friends I choice to upload it here to ma
 - [Prism launcher](https://prismlauncher.org/)
   - Set the modpack to minimum 6144 to 8192 MiB of RAM for best performance
 
-## Modpack
-
-- [Client](https://github.com/cerxil/Neoforge/releases/tag/Client)
-- [Raw mod list](https://github.com/cerxil/Neoforge/releases/tag)
-
 ---
 
 ## Whitelisting
